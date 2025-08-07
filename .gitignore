@@ -1,0 +1,65 @@
+# Xcode
+DerivedData/
+*.xcworkspace
+*.xcuserdata
+*.xccheckout
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# SwiftPM
+.build/
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Xcode Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# SwiftLint
+.swiftlint.cache
+
+# Archives
+*.xcarchive
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.orig
+
+# Simulator logs
+coreSimulatorLogs/
+
+# Personal IDE configs
+.idea/
+*.DS_Store
+
+# Env files
+.env
+.env.*
+
+# Firebase
+GoogleService-Info.plist
+
+# SPm checkouts
+.checkouts/
+
+# Symbol graph (Xcode 13+ Swift DocC)
+*.symbolgraph
+
+# Custom cache folders
+.cache/
